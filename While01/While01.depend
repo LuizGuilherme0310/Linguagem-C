@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1756423062 source:c:\projetos\while01\waili.c
+	<stdio.h>
+	<stdlib.h>
+
